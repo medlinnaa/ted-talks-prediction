@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn
+catboost
+lightgbm
+nltk
+sentence-transformers
